@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anna & Yannik – 10.10.2026</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --terra: #EA785B;
+    --olive: #5F5420;
+    --bluebell: #A1A8BE;
+    --cream: #F5D0C3;
+    --lilac: #E6BEE4;
+    --grape: #5F0015;
+    --white: #ffffff;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: var(--white);
+    color: #222;
+    line-height: 1.6;
+}
+
+section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.hero {
+    background: var(--terra);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 28px;
+    background: var(--grape);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    opacity: 0.8;
+}
+
+.alt {
+    background: var(--cream);
+}
+
+.location {
+    background: var(--bluebell);
+}
+
+.dresscode {
+    background: var(--lilac);
+}
+
+.rsvp {
+    background: var(--olive);
+    color: white;
+}
+
+iframe {
+    width: 100%;
+    border: none;
+    min-height: 800px;
+}
+footer {
+    padding: 30px;
+    font-size: 14px;
+    background: #f5f5f5;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <h1>Anna & Yannik</h1>
+    <p>10.10.2026 · 15:00 Uhr</p>
+    <p>Waldvogel<br>
+    Günzburger Straße 53<br>
+    89340 Leipheim</p>
+    <a href="#rsvp" class="button">Zu- & Absage</a>
+</section>
+
+<section>
+    <h2>Unsere Hochzeit</h2>
+    <p>
+    Am 10. Oktober 2026 feiern wir unsere freie Trauung<br>
+    und freuen uns sehr, diesen Tag mit euch zu verbringen.
+    </p>
+    <p>
+    Uns ist wichtig, gemeinsam eine schöne und entspannte Zeit zu haben –<br>
+    mit gutem Essen, guten Gesprächen und allem, was dazugehört.
+    </p>
+</section>
+
+<section class="alt">
+    <h2>Trauung & Abend</h2>
+    <p><strong>15:00 Uhr</strong><br>
+    Freie Trauung</p>
+    <p>
+    Im Anschluss<br>
+    Empfang · Abendessen · gemeinsamer Ausklang
+    </p>
+</section>
+
+<section class="location">
+    <h2>Location</h2>
+    <p>
+    Waldvogel<br>
+    Günzburger Straße 53<br>
+    89340 Leipheim
+    </p>
+    <p>
+    Parkplätze sind vor Ort vorhanden.<br>
+    Falls ihr ein Hotelzimmer benötigt, gebt uns bitte frühzeitig Bescheid.
+    </p>
+</section>
+
+<section class="dresscode">
+    <h2>Dresscode – Colourful Autumn</h2>
+    <p>
+    Wir freuen uns über ein buntes Farbbild – inspiriert von unserem Farbschema:
+    </p>
+    <p>
+    Terra Cotta · Olive · Bluebell · Sweet Cream · Lilac · Grape Fizz
+    </p>
+</section>
+
+<section class="rsvp" id="rsvp">
+    <h2>Zu- & Absage</h2>
+    <p>Bitte gebt uns bis zum 30.06.2026 Bescheid.</p>
+
+    <!-- Hier kommt das eingebettete Google-Formular -->
+    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSe5AMH4TRiXb-DJ1uaUoqZcXvQbr0O4D9aDX9gHqvHoZdroCw/viewform?embedded=true">
+    Lade…
+    </iframe>
+
+</section>
+
+<footer>
+    Anna & Yannik · 10.10.2026
+</footer>
+
+</body>
+</html>
